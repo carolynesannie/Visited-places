@@ -1,0 +1,35 @@
+body{
+    background: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+container{
+    max-width: 500px;
+    background: white;
+    margin:40px auto;
+    padding: 20px;
+}
+
+input,button{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button{
+    background: #6e4ec7;
+    color: blue;
+    border: none;
+    cursor:pointer;
+}
+
+ul{
+    padding:0;
+    list-style:none;
+}
+
+li{
+    background: #eee;
+    padding: 10px;
+    margin-top: 5px;
+}
